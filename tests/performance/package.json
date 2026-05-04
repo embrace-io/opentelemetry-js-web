@@ -17,7 +17,7 @@
     "chrome-remote-interface": "^0.33.3",
     "get-port": "^7.1.0",
     "lighthouse": "^12.6.1",
-    "playwright": "1.54.2",
+    "playwright": "1.55.1",
     "typescript": "^5.8.3"
   }
 }
